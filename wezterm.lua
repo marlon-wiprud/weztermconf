@@ -4,8 +4,8 @@ local wezterm = require("wezterm")
 -- This will hold the configuration.
 local config = wezterm.config_builder()
 
-config.window_background_opacity = 0.9
-config.macos_window_background_blur = 30
+config.window_background_opacity = 0.8
+config.macos_window_background_blur = 15
 
 -- config.colors = require("cyberdream")
 -- config.color_scheme = "Tokyo Night"
@@ -22,5 +22,7 @@ config.macos_window_background_blur = 30
 -- config.color_scheme = "Terminix Dark (Gogh)"
 -- config.color_scheme = "Tokyo Night"
 config.color_scheme = "JWR dark (terminal.sexy)"
+
+-- config.font = wezterm.font("IBMPlexMono")
 
 return config
